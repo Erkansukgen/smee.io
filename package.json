@@ -30,7 +30,7 @@
     "prop-types": "^15.7.2",
     "raven": "^2.6.4",
     "react": "^16.13.1",
-    "react-dom": "^16.13.1",
+    "react-dom": "^19.0.0",
     "react-json-view": "^1.19.1"
   },
   "devDependencies": {
